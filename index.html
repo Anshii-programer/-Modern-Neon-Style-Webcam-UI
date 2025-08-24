@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SnapCam — Simple Camera 📸</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">💙 SnapCam <span class="sub">— simple & cute camera</span></div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="frame">
+        <video id="video" class="mirror" autoplay playsinline muted></video>
+        <canvas id="canvas" style="display:none;"></canvas>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary">🎥 Start Camera</button>
+        <button id="stopBtn" class="btn ghost">⏹️ Stop</button>
+        <button id="snapBtn" class="btn accent">📸 Snapshot</button>
+      </div>
+       <div class="emoji-toolbar">
+      <span class="emoji" draggable="true">😎</span>
+      <span class="emoji" draggable="true">😂</span>
+      <span class="emoji" draggable="true">😍</span>
+      <span class="emoji" draggable="true">😡</span>
+      <span class="emoji" draggable="true">👑</span>
+    </div>
+
+      <p class="hint">Tip: Snapshot press karte hi image <strong>download</strong> ho jayegi. 😊</p>
+      <p id="status" class="status">Ready.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Made with 💜 for your LinkedIn demo
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
